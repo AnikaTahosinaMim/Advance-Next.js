@@ -1,0 +1,58 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Learn JavaScript Basics",
+      "description": "Study variables, functions, and loops",
+      "status": "completed",
+      "priority": "high",
+      "dueDate": "2026-04-20",
+      "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479"
+    },
+    {
+      "id": 2,
+      "title": "Practice React Components",
+      "description": "Create reusable components and props",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-04-22",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee"
+    },
+    {
+      "id": 3,
+      "title": "Build Portfolio Website",
+      "description": "Create personal portfolio using React",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-04-25",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f"
+    },
+    {
+      "id": 4,
+      "title": "Learn Tailwind CSS",
+      "description": "Understand utility classes and responsive design",
+      "status": "completed",
+      "priority": "low",
+      "dueDate": "2026-04-18",
+      "image": "https://images.unsplash.com/photo-1618477247222-acbdb0e159b3"
+    },
+    {
+      "id": 5,
+      "title": "API Integration Practice",
+      "description": "Fetch and display data using fetch/axios",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-04-23",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c"
+    },
+    {
+      "id": 6,
+      "title": "Fix Bugs in Project",
+      "description": "Debug errors in current React project",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-04-21",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+    }
+  ]
+}
